@@ -1,0 +1,456 @@
+.logo:hover{
+    cursor: pointer;
+    border:2px solid white;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+.box1{
+    height: 60px;
+    width: 100%;
+    background-color: rgb(7, 9, 9);
+    border: 0;
+    display: flex;
+    align-items: center;
+}
+ 
+.box2{
+    height: 8px;
+    width: 20px;
+    background-color: rgb(8, 8, 9);
+    margin-left: 10px;
+}
+
+.box3{
+    height: 50px;
+    width: 200px;
+    margin-left: 20px;
+    margin-top: 5px;
+    color: rgb(249, 242, 242); 
+}
+.box3:hover{
+    cursor: pointer;
+    border: 2px solid white;
+}
+p{
+    color: rgb(189, 187, 187);
+    margin-top: 5px;
+}
+h4{
+    margin-top: -13px;  
+}
+.box4{
+    display: flex;
+   
+}
+
+.select{
+height: 40px;
+width: 50px;
+background-color: rgb(224, 224, 222);
+align-items: center;
+border-style: none;
+border-radius: 5px 0 0 5px;
+
+} 
+.select:hover{
+    cursor: pointer;
+    background-color: rgb(182, 182, 180);
+}
+input{
+    height: 40px;
+    width: 550px;
+    background-color: rgb(250, 250, 249);
+    color: rgb(6, 6, 5);
+    font-size: 20px;  
+    box-sizing: border-box;
+    border-style: none;
+}
+.searchbar{
+    height: 40px;
+    width: 50px;
+    background-color: rgb(255, 165, 0);
+    border-radius: 0 5px 5px 0;
+    
+}
+.searchbar:hover{
+    cursor: pointer;
+    background-color: rgb(255, 140, 0);
+}
+.box5{
+    display: flex;
+    margin-left: 30px;
+}
+.navbar1{
+    height: 40px;
+    width: 50px;
+}  
+.select1{
+    height: 40px;
+    width: 80px;
+    background-color: rgb(6, 6, 5);
+    border-style: NONE;
+    margin-top: 5px;
+    color: aliceblue;
+}  
+.select1:hover{
+    cursor: pointer;
+    border: 2px solid rgb(254, 246, 246);
+}                
+
+.navbar2{
+    height: 50px;
+    width: 100px;
+    margin-left: 50px;
+    color: white;
+}
+.navbar2 h5{
+    margin-top: 5px;
+}
+.navbar2 p{
+    margin-top: -19px;
+    font-size: 14px;
+}
+.navbar3{
+    height: 50px;
+    width: 100px;
+    margin-left: 20px;
+    color: white;
+}
+.navbar3 h5{
+    margin-top: 5px;
+}
+.navbar3 p{
+    margin-top: -19px;
+    font-size: 14px;
+}
+
+.navbar4{
+    height: 50px;
+    width: 100px;
+    margin-left: 20px;
+    color: white;
+}
+.navbar4 h5{
+    margin-top: 5px;
+}
+
+
+.navbar2:hover, .navbar3:hover, .navbar4:hover{
+    cursor: pointer;
+    border: 2px solid rgb(254, 246, 246);
+}
+.nav{
+    height: 40px;
+    width: 100%;
+    background-color: rgb(37, 36, 36);
+    margin-top: 0;
+    border: 0;
+    display: flex;
+    justify-content: space-evenly;
+    color: white;
+}
+.nav p:hover{
+    cursor: pointer;
+    border: 2px solid white 
+}
+
+.hero.section{
+    height: 900px;
+    width: 100%;
+    background-color: rgb(249, 249, 158);
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+.section1{
+    height: 450px;
+    width: 350px;
+    background-color: aliceblue;
+    margin-top: 250px;
+    display: flex;
+    background-size: cover;
+    
+    
+}
+.section2{
+    height: 450px;
+    width: 350px;
+    background-color: aliceblue;
+    margin-top: 250px;
+    display: flex;
+    
+    
+} 
+.section3{
+    height: 450px;
+    width: 350px;
+    background-color: aliceblue;
+    margin-top: 250px;
+    display: flex;
+}
+.section4{
+    height: 450px;
+    width: 350px;
+    background-color: aliceblue;
+    margin-top: 250px;
+    display: flex;
+}
+
+.div1{
+ height: 200px;
+ width: 150px;
+ background-color: rgb(192, 190, 190);
+ margin: 10px;
+}
+.div2{
+ height: 200px;
+ width: 150px;
+ background-color: rgb(192, 190, 190);
+ margin: 10px;
+ margin-left: 13px;
+}
+.div3{
+ height: 200px;
+ width: 150px;
+ background-color: rgb(192, 190, 190);
+    margin: 10px;
+    position: absolute;
+    bottom: -70px;
+}
+.div4{
+ height: 200px;
+ width: 150px;
+ background-color: rgb(192, 190, 190);
+    position: absolute;
+    left:195px;
+    bottom: -60px;
+    margin-left: 13px;
+
+}
+ .div5{
+    height: 200px;
+    width: 150px;
+    background-color: rgb(192, 190, 190);
+    margin-left: 180px;
+    position: absolute;
+    bottom: -60px;
+
+}
+.div6{
+    height: 200px;
+    width: 150px;
+    background-color: rgb(192, 190, 190);
+    margin-left: 10px;
+    margin-top: 10px;
+    
+}
+.div7{
+    height: 200px;
+    width: 150px;
+    background-color: rgb(192, 190 , 190);
+    margin-left: 21px;
+    margin-top: 13px;
+
+
+
+}
+.div8{
+    height: 200px;
+    width: 150px;
+    background-color: rgb(192, 190, 190);
+    margin-left: 10px;
+position: absolute;
+    bottom: -60px;
+} 
+ .div9{
+    height: 200px;
+    width: 150px;
+    background-color: rgb(192, 190, 190);
+    margin-left: 10px;
+    margin-top: 14px;
+
+    
+}
+.div10{
+    height: 200px;
+    width: 150px;
+    background-color: rgb(192, 190,190);
+    margin-left: 185px;
+    position: absolute;
+    bottom: -60px;
+    
+}
+.div11{
+    height: 200px;
+    width: 150px;
+    background-color: rgb(192, 190, 190);
+    margin-left: 25px;
+    margin-top: 14px;
+
+
+}
+ .div12{
+    height: 200px;
+    width: 150px;
+    background-color: rgb(192, 190, 190);
+    margin-left: 10px;
+    position: absolute;
+    bottom: -60px;    
+    
+}
+.div13{
+    height: 200px;
+    width: 150px;
+    background-color: rgb(192, 190, 190);
+    margin-left: 10px;
+    margin-top: 14px;
+}
+.div14{
+    height: 200px;
+    width: 150px;
+    background-color: rgb(192, 190, 190);
+    margin-left: 185px;
+    position: absolute;
+    bottom: -60px;
+
+    
+}
+.div15{
+    height: 200px;
+    width: 150px;
+    background-color: rgb(192, 190, 190);
+    margin-left: 25px;
+    margin-top: 14px;
+}
+.div16{
+    height: 200px;
+    width: 150px;
+    background-color: rgb(192, 190, 190);
+    margin-left: 10px;
+    position: absolute;
+    bottom: -60px;
+} 
+.footer{
+    height: 40px;
+    width: 100%;
+    background-color: rgb(38, 32, 55);
+    border: 0;
+    display: flex;
+    justify-content: center;
+    color: white;
+}
+.footer1{
+    height: 350px;
+    width: 100%;
+    background-color: rgb(71, 58, 82);
+    margin-top: 0;
+    border: 0;
+    color: white;
+    display: flex;
+    justify-content:space-evenly;
+}
+.p.footer1:hover{
+    cursor: pointer;
+    text-decoration: underline;
+}
+.footer:hover{
+    cursor: pointer;
+    background-color:rgb(13, 13, 41) ;
+}
+
+.footerdiv1{
+    height: 300px;
+    width: 200px;
+    background-color: rgb(71, 58, 82);
+    color: white;
+    margin-left: -60px;
+}
+
+.footerdiv2{
+    height: 300px;
+    width: 250px;
+    background-color: rgb(71, 58, 82);
+    margin-left: -80px;
+    color: white;
+}
+.footerdiv3{
+    height: 300px;
+    width: 250px;
+    background-color: rgb(71, 58, 82);
+    color: white;
+    
+    
+}
+.footerdiv4{
+    height: 300px;
+    width: 250px;
+    background-color: rgb(71, 58, 82);
+    color: white;
+    margin-right: -80px;
+}
+.footer2{
+    height: 1px;
+    width: 100%;
+    background-color: rgb(162, 158, 167);
+    margin-top: 0;
+    border: 0;
+    display: flex;
+    justify-content: center;
+    color: white;
+}
+.footer3{
+    height: 120px;
+    width: 100%;
+    background-color: rgb(71, 58, 82);
+    display: flex;
+    justify-content: center;
+    color: white;
+}
+.logodiv{
+    height: 30px;
+    width: 100px;
+    border-color: 2px solid white;
+    background-color: aquamarine;
+    margin-top: 35px;
+    margin-left:150px;
+    
+}
+.logodiv1{
+    height: 30px;
+    width: 150px;
+    margin-top: 35px;
+    background-color: rgb(71, 58, 82);
+    margin-left:100px;
+    border: 1px solid white;
+}
+.logodiv2{
+    height: 30px;
+    width: 150px;
+    margin-top: 35px;
+    background-color: rgb(71, 58, 82);
+    margin-left:10px;
+    border: 1px solid white;
+}
+.footerdiv5{
+    height: 260px;
+    width: 100%;
+    background-color: rgb(38, 32, 55);
+    display: flex;
+    justify-content: center;
+}
+.h1{
+    height: 50px;
+    width: 100px;
+    background-color: rosybrown;
+}
+h2{
+    height: 60px;
+    width: 100px;
+    background-color: rgb(240, 218, 218);
+    margin-left: 10px;
+}
